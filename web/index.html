@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Veracruz 3D. El Puerto, Xalapa y Córdoba en un atlas abierto</title>
+<meta name="description" content="Atlas abierto en 3D del Puerto de Veracruz, Xalapa y Córdoba: edificios, relieve, agua y monumentos con datos abiertos.">
+<meta name="theme-color" content="#0b4a5e">
+<link rel="icon" href="./icono.svg" type="image/svg+xml">
+<script vite-ignore src="./atlas-config.js"></script>
+</head>
+<body>
+<div id="mapa" role="application" aria-label="Mapa en 3D"></div>
+<header class="marca"><h1>Veracruz 3D</h1><nav class="ciudades" aria-label="Ciudad"></nav></header>
+<nav class="dock" aria-label="Herramientas"></nav>
+<div class="controles" role="group" aria-label="Controles del mapa"></div>
+<aside class="panel" hidden tabindex="-1"></aside>
+<section class="leyenda" hidden aria-live="polite"></section>
+<section class="ficha" hidden tabindex="-1" aria-live="polite"></section>
+<section class="tour" hidden aria-live="polite"></section>
+<p class="creditos"><button type="button" class="enlace" data-abrir="acerca">Datos: OpenStreetMap, Overture, Google, Copernicus y más</button></p>
+<div class="carga" role="status"><i></i><span>Preparando la ciudad</span></div>
+<div class="aviso" role="status" hidden></div>
+<noscript>Este mapa necesita JavaScript y WebGL 2.</noscript>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>

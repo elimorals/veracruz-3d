@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "id": "catedral-xalapa",
+  "name": "Catedral Metropolitana de Xalapa",
+  "city_id": "veracruz-3d",
+  "center": [
+    -96.922996,
+    19.52777
+  ],
+  "height_m": 50.28,
+  "height_source": "https://es.wikipedia.org/wiki/Catedral_de_Xalapa",
+  "author": "Veracruz 3D",
+  "license": "CC-BY-4.0",
+  "units": "m",
+  "up": "Y",
+  "base_y": 0,
+  "lod0": "lod0.glb",
+  "lod1": "lod1.glb",
+  "attributes": [
+    "NORMAL",
+    "_PANEL"
+  ],
+  "panels": {
+    "0": "muro",
+    "1": "blanco",
+    "2": "escalon",
+    "3": "azotea",
+    "4": "teja",
+    "5": "vidrio",
+    "6": "madera",
+    "7": "bronce",
+    "8": "herreria",
+    "9": "caratula"
+  }
+}

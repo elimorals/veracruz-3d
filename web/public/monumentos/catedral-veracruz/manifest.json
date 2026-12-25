@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "id": "catedral-veracruz",
+  "name": "Catedral de Nuestra Señora de la Asunción, Veracruz",
+  "city_id": "veracruz-3d",
+  "center": [
+    -96.138246,
+    19.199786
+  ],
+  "height_m": 41,
+  "height_source": "https://sites.research.google/gr/open-buildings/temporal/",
+  "author": "Veracruz 3D",
+  "license": "CC-BY-4.0",
+  "units": "m",
+  "up": "Y",
+  "base_y": 0,
+  "lod0": "lod0.glb",
+  "lod1": "lod1.glb",
+  "attributes": [
+    "NORMAL",
+    "_PANEL"
+  ],
+  "panels": {
+    "0": "blanco",
+    "1": "moldura",
+    "2": "zocalo",
+    "3": "azotea",
+    "4": "azulejo",
+    "5": "azulejo2",
+    "6": "vidrio",
+    "7": "madera",
+    "8": "bronce",
+    "9": "herreria"
+  }
+}

@@ -1,0 +1,57 @@
+{
+ "datos": [
+  {
+   "t": "Altura de las torres",
+   "v": "43.5 metros",
+   "fuente": "https://es.wikipedia.org/wiki/Catedral_de_Córdoba_(México)",
+   "sitio": "Wikipedia"
+  },
+  {
+   "t": "Construcción",
+   "v": "De 1621 a 1725",
+   "fuente": "https://www.identidadveracruz.com/2019/05/18/catedral-de-cordoba-294-anos-de-historia/",
+   "sitio": "Identidad Veracruz"
+  },
+  {
+   "t": "Catedral desde",
+   "v": "14 de junio de 2000",
+   "fuente": "https://es.wikipedia.org/wiki/Catedral_de_Córdoba_(México)",
+   "sitio": "Wikipedia"
+  },
+  {
+   "t": "Estilo",
+   "v": "Ecléctico, barroco y neoclásico",
+   "fuente": "https://www.identidadveracruz.com/2019/05/18/catedral-de-cordoba-294-anos-de-historia/",
+   "sitio": "Identidad Veracruz"
+  }
+ ],
+ "mira": [
+  {
+   "v": "La cúpula octagonal con azulejos de Puebla",
+   "fuente": "https://es.wikipedia.org/wiki/Catedral_de_Córdoba_(México)",
+   "sitio": "Wikipedia"
+  },
+  {
+   "v": "Las dos torres, levantadas en épocas distintas, con campanario de dos pisos",
+   "fuente": "https://www.identidadveracruz.com/2019/05/18/catedral-de-cordoba-294-anos-de-historia/",
+   "sitio": "Identidad Veracruz"
+  },
+  {
+   "v": "Las tres puertas de arco; la principal tiene cuatro pares de columnas",
+   "fuente": "https://es.wikipedia.org/wiki/Catedral_de_Córdoba_(México)",
+   "sitio": "Wikipedia"
+  }
+ ],
+ "historia": [
+  {
+   "v": "A principios del siglo XX se construyeron el último piso de la segunda torre y la balaustrada.",
+   "fuente": "https://es.wikipedia.org/wiki/Catedral_de_Córdoba_(México)",
+   "sitio": "Wikipedia"
+  },
+  {
+   "v": "Tras los sismos de 2017 solo se restauró, sin modificaciones.",
+   "fuente": "https://www.identidadveracruz.com/2019/05/18/catedral-de-cordoba-294-anos-de-historia/",
+   "sitio": "Identidad Veracruz"
+  }
+ ]
+}

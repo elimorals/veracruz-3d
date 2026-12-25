@@ -1,0 +1,52 @@
+{
+ "datos": [
+  {
+   "t": "Construcción",
+   "v": "1905",
+   "fuente": "https://turismo.cordoba.gob.mx/en",
+   "sitio": "Turismo Córdoba (ayuntamiento)"
+  },
+  {
+   "t": "Arcos al frente",
+   "v": "21",
+   "fuente": "https://turismo.cordoba.gob.mx/en",
+   "sitio": "Turismo Córdoba (ayuntamiento)"
+  },
+  {
+   "t": "Archivo histórico",
+   "v": "Más de tres millones de documentos",
+   "fuente": "https://programadestinosmexico.com/2/es/arquitectura-colonial/palacio-municipal-cordoba/",
+   "sitio": "Programa Destinos México"
+  },
+  {
+   "t": "Reloj",
+   "v": "Más de 120 años y unas 600 piezas",
+   "fuente": "https://lasillarota.com/veracruz/vida/2024/3/20/esta-es-la-historia-del-reloj-de-120-anos-que-decora-el-palacio-de-cordoba-387257.html",
+   "sitio": "La Silla Rota"
+  }
+ ],
+ "mira": [
+  {
+   "v": "Los 21 arcos del portal",
+   "fuente": "https://turismo.cordoba.gob.mx/en",
+   "sitio": "Turismo Córdoba (ayuntamiento)"
+  },
+  {
+   "v": "El gran reloj en lo alto del edificio",
+   "fuente": "https://turismo.cordoba.gob.mx/en",
+   "sitio": "Turismo Córdoba (ayuntamiento)"
+  },
+  {
+   "v": "El mural Córdoba para siempre, en la escalinata",
+   "fuente": "http://cordobamx.com/2022/12/15/palacio-municipal/",
+   "sitio": "CórdobaMx"
+  }
+ ],
+ "historia": [
+  {
+   "v": "Reemplazó a las antiguas Casas Reales coloniales.",
+   "fuente": "http://cordobamx.com/2022/12/15/palacio-municipal/",
+   "sitio": "CórdobaMx"
+  }
+ ]
+}

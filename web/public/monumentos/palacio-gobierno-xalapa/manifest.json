@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "id": "palacio-gobierno-xalapa",
+  "name": "Palacio de Gobierno de Veracruz, Xalapa",
+  "city_id": "veracruz-3d",
+  "center": [
+    -96.922524,
+    19.527012
+  ],
+  "height_m": 27,
+  "height_source": "https://sites.research.google/gr/open-buildings/temporal/",
+  "author": "Veracruz 3D",
+  "license": "CC-BY-4.0",
+  "units": "m",
+  "up": "Y",
+  "base_y": 0,
+  "lod0": "lod0.glb",
+  "lod1": "lod1.glb",
+  "attributes": [
+    "NORMAL",
+    "_PANEL"
+  ],
+  "panels": {
+    "0": "marfil",
+    "1": "gris",
+    "2": "zocalo",
+    "3": "azotea",
+    "4": "vidrio",
+    "5": "madera",
+    "6": "toldo",
+    "7": "bronce",
+    "8": "herreria"
+  }
+}

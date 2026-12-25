@@ -1,0 +1,52 @@
+{
+ "datos": [
+  {
+   "t": "Construcción",
+   "v": "1687",
+   "fuente": "https://turismo.cordoba.gob.mx/en",
+   "sitio": "Turismo Córdoba (ayuntamiento)"
+  },
+  {
+   "t": "Tratados de Córdoba",
+   "v": "24 de agosto de 1821",
+   "fuente": "https://turismo.cordoba.gob.mx/en",
+   "sitio": "Turismo Córdoba (ayuntamiento)"
+  },
+  {
+   "t": "Lo mandó construir",
+   "v": "El capitán José Manuel Zevallos",
+   "fuente": "http://cordobamx.com/2022/12/16/portal-de-zevallos/",
+   "sitio": "CórdobaMx"
+  },
+  {
+   "t": "Niveles",
+   "v": "Dos, con portales",
+   "fuente": "http://cordobamx.com/2022/12/16/portal-de-zevallos/",
+   "sitio": "CórdobaMx"
+  }
+ ],
+ "mira": [
+  {
+   "v": "Los arcos de medio punto y las columnas talladas en piedra",
+   "fuente": "http://cordobamx.com/2022/12/16/portal-de-zevallos/",
+   "sitio": "CórdobaMx"
+  },
+  {
+   "v": "El patio central rodeado de corredores",
+   "fuente": "http://cordobamx.com/2022/12/16/portal-de-zevallos/",
+   "sitio": "CórdobaMx"
+  }
+ ],
+ "historia": [
+  {
+   "v": "Juan O'Donojú y Agustín de Iturbide se reunieron aquí el 24 de agosto de 1821.",
+   "fuente": "https://turismo.cordoba.gob.mx/en",
+   "sitio": "Turismo Córdoba (ayuntamiento)"
+  },
+  {
+   "v": "Hasta 1973 fue lugar de descanso para los viajeros que iban al puerto de Veracruz.",
+   "fuente": "https://www.lugaresturisticosdeveracruz.com/cordoba/portal-de-zevallos/",
+   "sitio": "Lugares Turísticos de Veracruz"
+  }
+ ]
+}

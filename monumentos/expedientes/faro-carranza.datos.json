@@ -1,0 +1,47 @@
+{
+ "datos": [
+  {
+   "t": "Altura",
+   "v": "50 metros",
+   "fuente": "https://www.mexicodesconocido.com.mx/faro-venustiano-carranza-veracruz.html",
+   "sitio": "México Desconocido"
+  },
+  {
+   "t": "Inauguración",
+   "v": "1910, por Porfirio Díaz",
+   "fuente": "https://www.mexicodesconocido.com.mx/faro-venustiano-carranza-veracruz.html",
+   "sitio": "México Desconocido"
+  },
+  {
+   "t": "Ingenieros",
+   "v": "Salvador Echegaray y Ernesto Lattine",
+   "fuente": "https://www.mexicodesconocido.com.mx/faro-venustiano-carranza-veracruz.html",
+   "sitio": "México Desconocido"
+  },
+  {
+   "t": "Estilo",
+   "v": "Neoclásico",
+   "fuente": "https://www.mexicodesconocido.com.mx/faro-venustiano-carranza-veracruz.html",
+   "sitio": "México Desconocido"
+  }
+ ],
+ "mira": [
+  {
+   "v": "El reloj en lo alto de la torre",
+   "fuente": "https://www.mexicodesconocido.com.mx/faro-venustiano-carranza-veracruz.html",
+   "sitio": "México Desconocido"
+  },
+  {
+   "v": "Los dos cuerpos laterales de dos pisos",
+   "fuente": "https://www.mexicodesconocido.com.mx/faro-venustiano-carranza-veracruz.html",
+   "sitio": "México Desconocido"
+  }
+ ],
+ "historia": [
+  {
+   "v": "Desde 1935 lo ocupa la Secretaría de Marina; con el presidente Adolfo Ruiz Cortines recibió su nombre actual y un museo.",
+   "fuente": "https://www.hmdb.org/m.asp?m=136249",
+   "sitio": "HMDB (placa histórica)"
+  }
+ ]
+}

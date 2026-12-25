@@ -1,0 +1,36 @@
+{
+  "id": "veracruz-3d",
+  "name": "Puerto de Veracruz 3D",
+  "state": "Veracruz",
+  "kind": "atlas",
+  "center": [
+    -96.1337,
+    19.2003
+  ],
+  "summary": "El Puerto de Veracruz y Boca del Río en 3D, con San Juan de Ulúa, el malecón, el Golfo con olas y barcos simulados, manejo en auto y lancha, recorrido y datos abiertos.",
+  "stats": {
+    "edificios 3D": "205,926",
+    "monumentos": "5",
+    "capas de datos": "10"
+  },
+  "engine": "MapLibre + Three.js",
+  "live_url": "https://elimorals.github.io/veracruz-3d/?ciudad=veracruz",
+  "repo_url": "https://github.com/elimorals/veracruz-3d",
+  "author": {
+    "name": "elimorals",
+    "handle": "@elimorals",
+    "github": "https://github.com/elimorals"
+  },
+  "data_sources": [
+    "OpenStreetMap",
+    "Overture Maps",
+    "Google Open Buildings",
+    "Copernicus DEM",
+    "Copernicus Sentinel-2",
+    "JRC Global Surface Water",
+    "ESA WorldCover",
+    "Meta y WRI"
+  ],
+  "license": "Código MIT, modelos CC BY 4.0. Cada fuente conserva sus términos.",
+  "status": "beta"
+}

@@ -1,0 +1,57 @@
+{
+ "datos": [
+  {
+   "t": "Inicio de la obra",
+   "v": "1855",
+   "fuente": "https://www.posta.com.mx/mexico/palacio-de-gobierno-de-xalapa-estara-en-rehabilitacion-por-que/v-vl1767681",
+   "sitio": "POSTA"
+  },
+  {
+   "t": "Forma actual",
+   "v": "Reconstruido y ampliado entre 1936 y 1940",
+   "fuente": "https://www.posta.com.mx/mexico/palacio-de-gobierno-de-xalapa-estara-en-rehabilitacion-por-que/v-vl1767681",
+   "sitio": "POSTA"
+  },
+  {
+   "t": "Estilo",
+   "v": "Neoclásico, de dos niveles",
+   "fuente": "https://programadestinosmexico.com/que-ver/destinos-mexico/palacio-de-gobierno-xalapa.html",
+   "sitio": "Programa Destinos México"
+  },
+  {
+   "t": "Material",
+   "v": "Cantera rosa",
+   "fuente": "https://programadestinosmexico.com/que-ver/destinos-mexico/palacio-de-gobierno-xalapa.html",
+   "sitio": "Programa Destinos México"
+  }
+ ],
+ "mira": [
+  {
+   "v": "El portal de arcos de medio punto sobre pilastras dóricas",
+   "fuente": "https://programadestinosmexico.com/que-ver/destinos-mexico/palacio-de-gobierno-xalapa.html",
+   "sitio": "Programa Destinos México"
+  },
+  {
+   "v": "El remate central con campana que sobresale del techo",
+   "fuente": "https://courthouses.co/?p=73467",
+   "sitio": "courthouses.co"
+  },
+  {
+   "v": "Los murales de Melchor Peredo en la entrada",
+   "fuente": "https://www.xalapaveracruz.mx/el-palacio-de-gobierno-corazon-politico-e-historico-de-xalapa-veracruz/",
+   "sitio": "xalapaveracruz.mx"
+  }
+ ],
+ "historia": [
+  {
+   "v": "Ocupa el lugar de la primera parroquia, un hospital y las Casas Consistoriales.",
+   "fuente": "https://www.posta.com.mx/mexico/palacio-de-gobierno-de-xalapa-estara-en-rehabilitacion-por-que/v-vl1767681",
+   "sitio": "POSTA"
+  },
+  {
+   "v": "Funcionó al principio como palacio municipal.",
+   "fuente": "https://www.posta.com.mx/mexico/palacio-de-gobierno-de-xalapa-estara-en-rehabilitacion-por-que/v-vl1767681",
+   "sitio": "POSTA"
+  }
+ ]
+}

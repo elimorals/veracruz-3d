@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "id": "portal-zevallos",
+  "name": "Portal de Zevallos",
+  "city_id": "veracruz-3d",
+  "center": [
+    -96.934632,
+    18.89462
+  ],
+  "height_m": 11.5,
+  "height_source": "https://sites.research.google/gr/open-buildings/temporal/",
+  "author": "Veracruz 3D",
+  "license": "CC-BY-4.0",
+  "units": "m",
+  "up": "Y",
+  "base_y": 0,
+  "lod0": "lod0.glb",
+  "lod1": "lod1.glb",
+  "attributes": [
+    "NORMAL",
+    "_PANEL"
+  ],
+  "panels": {
+    "0": "rojo",
+    "1": "filete",
+    "2": "crema",
+    "3": "piedra",
+    "4": "teja",
+    "5": "azotea",
+    "6": "zocalo",
+    "7": "vidrio",
+    "8": "madera",
+    "9": "herreria",
+    "10": "piso",
+    "11": "planta"
+  }
+}

@@ -1,0 +1,57 @@
+{
+ "datos": [
+  {
+   "t": "Altura de la torre",
+   "v": "50.28 metros",
+   "fuente": "https://es.wikipedia.org/wiki/Catedral_de_Xalapa",
+   "sitio": "Wikipedia"
+  },
+  {
+   "t": "Construcción",
+   "v": "De 1641 a 1772",
+   "fuente": "https://www.yucatan.com.mx/imagen/2022/02/06/la-catedral-de-xalapa-como-es-la-sede-del-arzobispo-jorge-carlos-patron-wong-295190.html",
+   "sitio": "Diario de Yucatán"
+  },
+  {
+   "t": "Torre",
+   "v": "Terminada en 1778",
+   "fuente": "https://es.wikipedia.org/wiki/Catedral_de_Xalapa",
+   "sitio": "Wikipedia"
+  },
+  {
+   "t": "Remodelación neogótica",
+   "v": "1896",
+   "fuente": "https://es.wikipedia.org/wiki/Catedral_de_Xalapa",
+   "sitio": "Wikipedia"
+  }
+ ],
+ "mira": [
+  {
+   "v": "La base de la torre poniente, que quedó sin construir, con cuatro gárgolas",
+   "fuente": "https://es.wikipedia.org/wiki/Catedral_de_Xalapa",
+   "sitio": "Wikipedia"
+  },
+  {
+   "v": "El reloj traído de Londres hacia 1778, que sigue funcionando",
+   "fuente": "https://es.wikipedia.org/wiki/Catedral_de_Xalapa",
+   "sitio": "Wikipedia"
+  },
+  {
+   "v": "El piso interior inclinado, porque el templo se asienta en una pendiente",
+   "fuente": "https://programadestinosmexico.com/2/es/arquitectura-religiosa/catedral-metropolitana-de-la-inmaculada-concepcion-xalapa/",
+   "sitio": "Programa Destinos México"
+  }
+ ],
+ "historia": [
+  {
+   "v": "La remodelación de 1896 le dio la fachada neogótica.",
+   "fuente": "https://es.wikipedia.org/wiki/Catedral_de_Xalapa",
+   "sitio": "Wikipedia"
+  },
+  {
+   "v": "En 2026 la fachada cambió de amarillo a blanco con relieves grises.",
+   "fuente": "https://www.masnoticias.mx/nueva-imagen-para-la-catedral-metropolitana-de-xalapa/",
+   "sitio": "Más Noticias"
+  }
+ ]
+}

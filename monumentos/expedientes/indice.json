@@ -1,0 +1,373 @@
+[
+ {
+  "id": "san-juan-de-ulua",
+  "ciudad": "veracruz",
+  "nombre": "San Juan de Ulúa",
+  "corto": "Ulúa",
+  "centro": [
+   -96.1311,
+   19.2092
+  ],
+  "huellas": [
+   "906a5017-b285-4c2a-a723-adb5859ca321",
+   "09fee89b-d7bb-4819-bd53-6a424ebd4fa2",
+   "feeb04b1-3794-4be9-b68a-669e51059bf1",
+   "4684d365-130a-4f21-802f-a735d8f09676",
+   "24eab196-f7a3-4d30-9b15-2f47ab2f1ef0",
+   "d1594d0d-d58b-4b7d-81f1-a62eed718f95",
+   "d3bf6c7e-c444-4f48-a906-0932ce9d34c4"
+  ],
+  "altura_m": 27,
+  "altura_tipo": "estimada",
+  "anio": 1779,
+  "frase": "En su muro sur se amarraban los barcos de la flota de Indias: tenía argollas de bronce empotradas.",
+  "fuente_frase": "https://revistas.inah.gob.mx/index.php/diariodecampo/article/download/9258/10040/17474",
+  "altura_nota": "Es la altura general de los muros: la fuente dice que 'no pasa de 8 m' (tope, no medida exacta). Las torres sobresalen y no se encontró su altura publicada.",
+  "anio_fuente": "https://www.reportajesmetropolitanos.com.mx/reportajes_san%20juan%20de%20ulua.htm",
+  "anio_nota": "Fortificación por etapas, sin un año único de terminación. 1779 es el fin del revellín (Reportajes Metropolitanos); Diario de Campo del INAH fecha las lunetas del programa final en 1778-1779. Las obras empezaron hacia 1535.",
+  "frente": [
+   200,
+   230,
+   150,
+   95
+  ],
+  "talla": [
+   150,
+   58
+  ],
+  "abierto": true,
+  "solido": false,
+  "anio_texto": "Por etapas, de hacia 1535 a 1779",
+  "medida": {
+   "t": "Muros",
+   "v": "No pasan de 8 m",
+   "corto": "Muros de hasta 8 m"
+  }
+ },
+ {
+  "id": "faro-carranza",
+  "ciudad": "veracruz",
+  "nombre": "Faro Venustiano Carranza",
+  "corto": "Faro Carranza",
+  "centro": [
+   -96.133319,
+   19.201562
+  ],
+  "huellas": [
+   "1746a2d9-c1f4-47f6-9c88-f0b1a2367a05"
+  ],
+  "altura_m": 50,
+  "altura_tipo": "publicada",
+  "anio": 1910,
+  "frase": "En 1914 fue sede del gobierno de Venustiano Carranza, cuando Veracruz era capital del país.",
+  "fuente_frase": "https://www.mexicodesconocido.com.mx/faro-venustiano-carranza-veracruz.html",
+  "altura_nota": "México Desconocido y Wikipedia en español dicen 50 m; Programa Destinos México dice 52 m. Se toma 50 m.",
+  "anio_fuente": "https://www.mexicodesconocido.com.mx/faro-venustiano-carranza-veracruz.html",
+  "anio_nota": "Construcción iniciada en 1902, inaugurado en 1910. La placa de HMDB habla de 1902, pero se refiere a las obras del puerto.",
+  "altura_fuente": "https://www.mexicodesconocido.com.mx/faro-venustiano-carranza-veracruz.html",
+  "frente": [
+   328,
+   64,
+   95,
+   29
+  ],
+  "talla": [
+   42,
+   62
+  ]
+ },
+ {
+  "id": "catedral-veracruz",
+  "ciudad": "veracruz",
+  "nombre": "Catedral de Nuestra Señora de la Asunción",
+  "corto": "Catedral de Veracruz",
+  "centro": [
+   -96.138246,
+   19.199786
+  ],
+  "huellas": [
+   "19a8c2e5-137a-4e4d-845f-95331f63ca5c"
+  ],
+  "altura_m": 41,
+  "altura_tipo": "estimada",
+  "anio": 1731,
+  "frase": "Sus candiles de cristal de Baccarat fueron un regalo del Imperio austrohúngaro.",
+  "fuente_frase": "https://desdelafe.mx/noticias/turismo-religioso/catedral-de-veracruz-arquitectura-historia/",
+  "altura_nota": "No hay altura publicada de la torre. Desde la Fe da 36 m para la cúpula; SkyscraperPage copia ese dato (118 pies) como si fuera la aguja, por error. En foto la torre se ve más alta que la cúpula.",
+  "anio_fuente": "https://es.wikipedia.org/wiki/Catedral_de_Veracruz",
+  "anio_nota": "Año de conclusión del templo. La torre es posterior: 1859 según Desde la Fe, principios del siglo XX según Wikipedia.",
+  "frente": [
+   236,
+   56,
+   80,
+   30
+  ],
+  "talla": [
+   42,
+   60
+  ],
+  "anio_texto": "1731; la torre es posterior",
+  "medida": {
+   "t": "Cúpula",
+   "v": "36 m",
+   "corto": "Cúpula de 36 m"
+  }
+ },
+ {
+  "id": "palacio-municipal-veracruz",
+  "ciudad": "veracruz",
+  "nombre": "Palacio Municipal de Veracruz",
+  "corto": "Palacio Municipal",
+  "centro": [
+   -96.137947,
+   19.2006
+  ],
+  "huellas": [
+   "172fceb5-1c0a-483d-a9ec-dd200465ecdb"
+  ],
+  "altura_m": 25,
+  "altura_tipo": "estimada",
+  "anio": 1627,
+  "frase": "Su torre tuvo el primer reloj público de Veracruz y, se dice, servía para vigilar.",
+  "fuente_frase": "https://programadestinosmexico.com/que-ver/arquitectura-colonial/palacio-municipal-veracruz.html",
+  "altura_nota": "No se encontró altura publicada del edificio ni de la torre.",
+  "anio_fuente": "https://veracruz.mx/atractivo.php?idnota=1508",
+  "anio_nota": "Gobierno de Veracruz: iniciado en 1609 y terminado en 1627. Programa Destinos México y el Repositorio INAH lo fechan en 1608.",
+  "frente": [
+   236,
+   60,
+   85,
+   40
+  ],
+  "talla": [
+   48,
+   60
+  ]
+ },
+ {
+  "id": "baluarte-santiago",
+  "ciudad": "veracruz",
+  "nombre": "Baluarte de Santiago",
+  "corto": "Baluarte",
+  "centro": [
+   -96.133255,
+   19.198088
+  ],
+  "huellas": [
+   "080ca005-d36c-4070-b463-ae5157c72382"
+  ],
+  "altura_m": 13.5,
+  "altura_tipo": "estimada",
+  "anio": 1635,
+  "frase": "Es el único de los nueve baluartes de la muralla de Veracruz que sigue en pie.",
+  "fuente_frase": "https://es.wikipedia.org/wiki/Baluarte_de_Santiago",
+  "altura_nota": "Sin altura total publicada. El artículo del INAH cita que el 'terraplén levanta de 6 a 8 metros del nivel del suelo' (rango y redacción ambigua): sirve solo como guía para modelar.",
+  "anio_fuente": "https://es.wikipedia.org/wiki/Baluarte_de_Santiago",
+  "anio_nota": "Coinciden Wikipedia y Programa Destinos México; HMDB menciona la inscripción de 1635 en la entrada.",
+  "frente": [
+   304,
+   56,
+   70,
+   24
+  ],
+  "talla": [
+   36,
+   58
+  ],
+  "abierto": true
+ },
+ {
+  "id": "catedral-xalapa",
+  "ciudad": "xalapa",
+  "nombre": "Catedral de la Inmaculada Concepción de Xalapa",
+  "corto": "Catedral de Xalapa",
+  "centro": [
+   -96.922996,
+   19.52777
+  ],
+  "huellas": [
+   "7ab0ac24-5791-4c7f-83ec-2587d977c81b"
+  ],
+  "altura_m": 50.28,
+  "altura_tipo": "publicada",
+  "anio": 1772,
+  "frase": "La llaman la catedral de la torre mocha: la segunda torre nunca se levantó.",
+  "fuente_frase": "https://es.wikipedia.org/wiki/Catedral_de_Xalapa",
+  "altura_nota": "Lo dicen Wikipedia en español y Diario de Yucatán (2022), que probablemente toma el mismo origen. Sin fuente oficial.",
+  "anio_fuente": "https://www.yucatan.com.mx/imagen/2022/02/06/la-catedral-de-xalapa-como-es-la-sede-del-arzobispo-jorge-carlos-patron-wong-295190.html",
+  "anio_nota": "Obra concluida en 1772; la torre se terminó en 1778 y la fachada neogótica es de 1896.",
+  "altura_fuente": "https://es.wikipedia.org/wiki/Catedral_de_Xalapa",
+  "base": -2.7,
+  "frente": [
+   193,
+   40,
+   75,
+   32
+  ],
+  "talla": [
+   42,
+   62
+  ],
+  "anio_texto": "1772; torre de 1778 y fachada de 1896"
+ },
+ {
+  "id": "palacio-gobierno-xalapa",
+  "ciudad": "xalapa",
+  "nombre": "Palacio de Gobierno de Veracruz",
+  "corto": "Palacio de Gobierno",
+  "centro": [
+   -96.922524,
+   19.527012
+  ],
+  "huellas": [
+   "a29332ab-724a-47b2-b843-3906c3d371ea"
+  ],
+  "altura_m": 21,
+  "altura_tipo": "estimada",
+  "anio": 1855,
+  "frase": "Su fachada lleva en relieve los escudos de Veracruz, Xalapa, Córdoba y Orizaba.",
+  "fuente_frase": "https://www.xalapaveracruz.mx/palacio-de-gobierno/",
+  "altura_nota": "No se encontró altura publicada.",
+  "anio_fuente": "https://www.posta.com.mx/mexico/palacio-de-gobierno-de-xalapa-estara-en-rehabilitacion-por-que/v-vl1767681",
+  "anio_nota": "1855 es el inicio de la construcción (courthouses.co da 1854 a 1855). El edificio actual viene de la obra de 1936 a 1940, cuando se derribó el antiguo y se amplió al poniente.",
+  "base": -0.7,
+  "frente": [
+   352,
+   92,
+   95,
+   34
+  ],
+  "talla": [
+   62,
+   60
+  ],
+  "anio_texto": "1855; forma actual de 1936 a 1940"
+ },
+ {
+  "id": "museo-antropologia-xalapa",
+  "ciudad": "xalapa",
+  "nombre": "Museo de Antropología de Xalapa",
+  "corto": "Museo de Antropología",
+  "centro": [
+   -96.931192,
+   19.550511
+  ],
+  "huellas": [
+   "ce87958d-85d0-45a4-a679-1cb3f57f5918"
+  ],
+  "altura_m": 7,
+  "altura_tipo": "estimada",
+  "anio": 1986,
+  "frase": "Su galería baja por la ladera en 18 desniveles, entre salas y patios con plantas.",
+  "fuente_frase": "https://es.wikipedia.org/wiki/Museo_de_Antropología_de_Xalapa",
+  "altura_nota": "No se encontró altura publicada.",
+  "anio_fuente": "https://www.uv.mx/max/noticias/hoy-celebramos-40-anos-del-max/",
+  "anio_nota": "El edificio actual abrió el 30 de octubre de 1986 según la Universidad Veracruzana; el Sistema de Información Cultural pone 29 de octubre.",
+  "base": -4.4,
+  "frente": [
+   151,
+   150,
+   130,
+   40
+  ],
+  "talla": [
+   130,
+   60
+  ]
+ },
+ {
+  "id": "catedral-cordoba",
+  "ciudad": "cordoba",
+  "nombre": "Catedral de la Inmaculada Concepción de Córdoba",
+  "corto": "Catedral de Córdoba",
+  "centro": [
+   -96.934089,
+   18.893358
+  ],
+  "huellas": [
+   "12e96dc9-011c-47e8-afa1-7f049690965c"
+  ],
+  "altura_m": 43.5,
+  "altura_tipo": "publicada",
+  "anio": 1725,
+  "frase": "Un temblor tiró sus primeras campanas; hoy se exhiben en el atrio.",
+  "fuente_frase": "https://es.wikipedia.org/wiki/Catedral_de_Córdoba_(México)",
+  "altura_nota": "'43 metros y medio' para las dos torres. Coinciden Wikipedia en español e Identidad Veracruz; sin fuente oficial.",
+  "anio_fuente": "https://www.identidadveracruz.com/2019/05/18/catedral-de-cordoba-294-anos-de-historia/",
+  "anio_nota": "Iniciada en 1621 y concluida en 1725. A principios del siglo XX se añadieron el último piso de la segunda torre, la balaustrada y la fachada neoclásica.",
+  "altura_fuente": "https://es.wikipedia.org/wiki/Catedral_de_Córdoba_(México)",
+  "frente": [
+   311,
+   44,
+   80,
+   34
+  ],
+  "talla": [
+   48,
+   62
+  ]
+ },
+ {
+  "id": "portal-zevallos",
+  "ciudad": "cordoba",
+  "nombre": "Portal de Zevallos",
+  "corto": "Portal de Zevallos",
+  "centro": [
+   -96.934632,
+   18.89462
+  ],
+  "huellas": [
+   "c4ebb995-a667-43f0-85c8-76caac1e1fe0"
+  ],
+  "altura_m": 11,
+  "altura_tipo": "estimada",
+  "anio": 1687,
+  "frase": "Aquí se firmaron los Tratados de Córdoba, el 24 de agosto de 1821.",
+  "fuente_frase": "https://www.lugaresturisticosdeveracruz.com/cordoba/portal-de-zevallos/",
+  "altura_nota": "No se encontró altura publicada.",
+  "anio_fuente": "https://turismo.cordoba.gob.mx/en",
+  "anio_nota": "El turismo municipal y CórdobaMx dicen 1687; el Gobierno de Veracruz y otros sitios dicen siglo XVIII.",
+  "frente": [
+   221,
+   46,
+   60,
+   21
+  ],
+  "talla": [
+   34,
+   58
+  ],
+  "anio_texto": "1687, según el ayuntamiento"
+ },
+ {
+  "id": "palacio-municipal-cordoba",
+  "ciudad": "cordoba",
+  "nombre": "Palacio Municipal de Córdoba",
+  "corto": "Palacio Municipal",
+  "centro": [
+   -96.935294,
+   18.894452
+  ],
+  "huellas": [
+   "c561c6d9-b68f-4ae8-983f-28d51f40027a"
+  ],
+  "altura_m": 20,
+  "altura_tipo": "estimada",
+  "anio": 1905,
+  "frase": "Sus 21 arcos recuerdan la batalla del 21 de mayo de 1821.",
+  "fuente_frase": "https://turismo.cordoba.gob.mx/en",
+  "altura_nota": "No se encontró altura publicada.",
+  "anio_fuente": "https://turismo.cordoba.gob.mx/en",
+  "anio_nota": "Todas las páginas abiertas dan 1905; ninguna da el día de inauguración.",
+  "frente": [
+   132,
+   90,
+   95,
+   16
+  ],
+  "talla": [
+   52,
+   60
+  ]
+ }
+]

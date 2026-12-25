@@ -1,0 +1,57 @@
+{
+ "datos": [
+  {
+   "t": "Superficie",
+   "v": "5.34 hectáreas",
+   "fuente": "https://inah.gob.mx/images/boletines/2025/616/Boletin%20616.pdf",
+   "sitio": "INAH, boletín 616 (2025)"
+  },
+  {
+   "t": "Altura general",
+   "v": "No pasa de 8 m",
+   "fuente": "https://revistas.inah.gob.mx/index.php/anales/article/download/7118/7961",
+   "sitio": "Anales del INAH"
+  },
+  {
+   "t": "Material",
+   "v": "Piedra múcara, de origen coralino",
+   "fuente": "https://revistas.inah.gob.mx/index.php/anales/article/download/7118/7961",
+   "sitio": "Anales del INAH"
+  },
+  {
+   "t": "Artillería",
+   "v": "Llegó a 103 cañones tras las reformas del siglo XVIII",
+   "fuente": "https://revistas.inah.gob.mx/index.php/diariodecampo/article/download/9258/10040/17474",
+   "sitio": "Diario de Campo, INAH"
+  }
+ ],
+ "mira": [
+  {
+   "v": "Las argollas de bronce y cobre, de 70 cm de diámetro, ancladas en los muros inclinados",
+   "fuente": "https://revistas.inah.gob.mx/index.php/anales/article/download/7118/7961",
+   "sitio": "Anales del INAH"
+  },
+  {
+   "v": "El torreón de planta poligonal sobre el baluarte de San Pedro, donde estuvo el primer faro de Veracruz",
+   "fuente": "https://revistas.inah.gob.mx/index.php/anales/article/download/7118/7961",
+   "sitio": "Anales del INAH"
+  },
+  {
+   "v": "La Torre de San Felipe del Real, el punto más alto del conjunto",
+   "fuente": "https://inah.gob.mx/images/boletines/2025/616/Boletin%20616.pdf",
+   "sitio": "INAH, boletín 616 (2025)"
+  }
+ ],
+ "historia": [
+  {
+   "v": "El 23 de noviembre de 1825 la guarnición española entregó el fuerte, último episodio de la guerra de Independencia.",
+   "fuente": "https://revistas.inah.gob.mx/index.php/anales/article/download/7118/7961",
+   "sitio": "Anales del INAH"
+  },
+  {
+   "v": "Fue fortaleza, prisión y taller del Arsenal Nacional; el INAH empezó a retirar los añadidos industriales en 1964.",
+   "fuente": "https://revistas.inah.gob.mx/index.php/diariodecampo/article/download/9258/10040/17474",
+   "sitio": "Diario de Campo, INAH"
+  }
+ ]
+}

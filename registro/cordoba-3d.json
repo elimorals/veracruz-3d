@@ -1,0 +1,36 @@
+{
+  "id": "cordoba-3d",
+  "name": "Córdoba 3D",
+  "state": "Veracruz",
+  "kind": "atlas",
+  "center": [
+    -96.9347,
+    18.8942
+  ],
+  "summary": "Córdoba y Fortín en 3D sobre su relieve, con la catedral, el Portal de Zevallos, el Palacio Municipal, manejo en auto, recorrido y datos abiertos.",
+  "stats": {
+    "edificios 3D": "120,187",
+    "monumentos": "3",
+    "capas de datos": "10"
+  },
+  "engine": "MapLibre + Three.js",
+  "live_url": "https://elimorals.github.io/veracruz-3d/?ciudad=cordoba",
+  "repo_url": "https://github.com/elimorals/veracruz-3d",
+  "author": {
+    "name": "elimorals",
+    "handle": "@elimorals",
+    "github": "https://github.com/elimorals"
+  },
+  "data_sources": [
+    "OpenStreetMap",
+    "Overture Maps",
+    "Google Open Buildings",
+    "Copernicus DEM",
+    "Copernicus Sentinel-2",
+    "JRC Global Surface Water",
+    "ESA WorldCover",
+    "Meta y WRI"
+  ],
+  "license": "Código MIT, modelos CC BY 4.0. Cada fuente conserva sus términos.",
+  "status": "beta"
+}

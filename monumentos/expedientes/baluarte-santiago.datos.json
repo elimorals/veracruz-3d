@@ -1,0 +1,57 @@
+{
+ "datos": [
+  {
+   "t": "Terminación",
+   "v": "1635",
+   "fuente": "https://es.wikipedia.org/wiki/Baluarte_de_Santiago",
+   "sitio": "Wikipedia"
+  },
+  {
+   "t": "Terraplén",
+   "v": "De 6 a 8 metros sobre el suelo",
+   "fuente": "https://revistas.inah.gob.mx/index.php/digitales/article/download/11994/12759/23447",
+   "sitio": "INAH, García García"
+  },
+  {
+   "t": "Capacidad",
+   "v": "22 cañones",
+   "fuente": "https://es.wikipedia.org/wiki/Baluarte_de_Santiago",
+   "sitio": "Wikipedia"
+  },
+  {
+   "t": "Museo",
+   "v": "Desde 1991",
+   "fuente": "https://programadestinosmexico.com/playas/museo-de-sitio-baluarte-de-santiago-veracruz.html",
+   "sitio": "Programa Destinos México"
+  }
+ ],
+ "mira": [
+  {
+   "v": "La larga rampa de la entrada",
+   "fuente": "https://programadestinosmexico.com/playas/museo-de-sitio-baluarte-de-santiago-veracruz.html",
+   "sitio": "Programa Destinos México"
+  },
+  {
+   "v": "La planta irregular de siete lados",
+   "fuente": "https://revistas.inah.gob.mx/index.php/digitales/article/download/11994/12759/23447",
+   "sitio": "INAH, García García"
+  },
+  {
+   "v": "La inscripción de 1635 en la entrada",
+   "fuente": "https://www.hmdb.org/m.asp?m=137401",
+   "sitio": "HMDB (placa histórica)"
+  }
+ ],
+ "historia": [
+  {
+   "v": "La muralla de la ciudad se terminó de demoler en 1880.",
+   "fuente": "https://www.hmdb.org/m.asp?m=137401",
+   "sitio": "HMDB (placa histórica)"
+  },
+  {
+   "v": "Aquí se exhiben las Joyas del Pescador, piezas prehispánicas que un pescador halló en 1976.",
+   "fuente": "https://es.wikipedia.org/wiki/Baluarte_de_Santiago",
+   "sitio": "Wikipedia"
+  }
+ ]
+}

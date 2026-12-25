@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "museo-antropologia-xalapa",
+  "name": "Museo de Antropología de Xalapa",
+  "city_id": "veracruz-3d",
+  "center": [
+    -96.931192,
+    19.550511
+  ],
+  "height_m": 17.5,
+  "height_source": "https://sites.research.google/gr/open-buildings/temporal/",
+  "author": "Veracruz 3D",
+  "license": "CC-BY-4.0",
+  "units": "m",
+  "up": "Y",
+  "base_y": 0,
+  "lod0": "lod0.glb",
+  "lod1": "lod1.glb",
+  "attributes": [
+    "NORMAL",
+    "_PANEL"
+  ],
+  "panels": {
+    "0": "cantera",
+    "1": "losa",
+    "2": "sombra",
+    "3": "vidrio",
+    "4": "planta",
+    "5": "pergola",
+    "6": "piedra"
+  }
+}

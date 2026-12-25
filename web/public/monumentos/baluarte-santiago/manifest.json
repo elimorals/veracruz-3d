@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "baluarte-santiago",
+  "name": "Baluarte de Santiago",
+  "city_id": "veracruz-3d",
+  "center": [
+    -96.133255,
+    19.198088
+  ],
+  "height_m": 13.5,
+  "height_source": "https://sites.research.google/gr/open-buildings/temporal/",
+  "author": "Veracruz 3D",
+  "license": "CC-BY-4.0",
+  "units": "m",
+  "up": "Y",
+  "base_y": 0,
+  "lod0": "lod0.glb",
+  "lod1": "lod1.glb",
+  "attributes": [
+    "NORMAL",
+    "_PANEL"
+  ],
+  "panels": {
+    "0": "piedra",
+    "1": "oscura",
+    "2": "clara",
+    "3": "piso",
+    "4": "vano",
+    "5": "madera",
+    "6": "bronce",
+    "7": "herreria"
+  }
+}

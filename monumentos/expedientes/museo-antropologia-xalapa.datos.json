@@ -1,0 +1,57 @@
+{
+ "datos": [
+  {
+   "t": "Apertura del edificio",
+   "v": "30 de octubre de 1986",
+   "fuente": "https://www.uv.mx/max/noticias/hoy-celebramos-40-anos-del-max/",
+   "sitio": "MAX, Universidad Veracruzana"
+  },
+  {
+   "t": "Diseño",
+   "v": "Edward Durell Stone & Associates",
+   "fuente": "https://www.uv.mx/max/noticias/hoy-celebramos-40-anos-del-max/",
+   "sitio": "MAX, Universidad Veracruzana"
+  },
+  {
+   "t": "Construcción",
+   "v": "12,000 metros cuadrados",
+   "fuente": "https://www.uv.mx/max/noticias/hoy-celebramos-40-anos-del-max/",
+   "sitio": "MAX, Universidad Veracruzana"
+  },
+  {
+   "t": "Colección",
+   "v": "Más de 25,000 piezas, unas 1,500 en exhibición",
+   "fuente": "https://www.uv.mx/max/noticias/hoy-celebramos-40-anos-del-max/",
+   "sitio": "MAX, Universidad Veracruzana"
+  }
+ ],
+ "mira": [
+  {
+   "v": "Las ventanas cuadradas, que evocan los nichos de El Tajín",
+   "fuente": "https://es.wikipedia.org/wiki/Museo_de_Antropología_de_Xalapa",
+   "sitio": "Wikipedia"
+  },
+  {
+   "v": "La forma alargada, un homenaje a la geografía de Veracruz",
+   "fuente": "https://www.uv.mx/max/historia-del-max",
+   "sitio": "MAX, Universidad Veracruzana"
+  },
+  {
+   "v": "La cabeza olmeca que preside el vestíbulo",
+   "fuente": "https://www.mexicodesconocido.com.mx/el-museo-de-antropologia-de-xalapa-veracruz.html",
+   "sitio": "México Desconocido"
+  }
+ ],
+ "historia": [
+  {
+   "v": "El primer museo, de planta circular, abrió el 20 de noviembre de 1960.",
+   "fuente": "https://www.uv.mx/max/historia-del-max",
+   "sitio": "MAX, Universidad Veracruzana"
+  },
+  {
+   "v": "El edificio actual se construyó en 15 meses.",
+   "fuente": "https://es.wikipedia.org/wiki/Museo_de_Antropología_de_Xalapa",
+   "sitio": "Wikipedia"
+  }
+ ]
+}

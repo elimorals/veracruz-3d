@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "id": "faro-carranza",
+  "name": "Faro Venustiano Carranza",
+  "city_id": "veracruz-3d",
+  "center": [
+    -96.133319,
+    19.201562
+  ],
+  "height_m": 50,
+  "height_source": "https://www.mexicodesconocido.com.mx/faro-venustiano-carranza-veracruz.html",
+  "author": "Veracruz 3D",
+  "license": "CC-BY-4.0",
+  "units": "m",
+  "up": "Y",
+  "base_y": 0,
+  "lod0": "lod0.glb",
+  "lod1": "lod1.glb",
+  "attributes": [
+    "NORMAL",
+    "_PANEL"
+  ],
+  "panels": {
+    "0": "blanco",
+    "1": "moldura",
+    "2": "ladrillo",
+    "3": "zocalo",
+    "4": "azotea",
+    "5": "vidrio",
+    "6": "madera",
+    "7": "herreria",
+    "8": "caratula",
+    "9": "lampara",
+    "10": "cupulin"
+  }
+}

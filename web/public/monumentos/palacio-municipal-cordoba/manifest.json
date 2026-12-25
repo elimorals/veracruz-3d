@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "id": "palacio-municipal-cordoba",
+  "name": "Palacio Municipal de Córdoba",
+  "city_id": "veracruz-3d",
+  "center": [
+    -96.935294,
+    18.894452
+  ],
+  "height_m": 24,
+  "height_source": "https://sites.research.google/gr/open-buildings/temporal/",
+  "author": "Veracruz 3D",
+  "license": "CC-BY-4.0",
+  "units": "m",
+  "up": "Y",
+  "base_y": 0,
+  "lod0": "lod0.glb",
+  "lod1": "lod1.glb",
+  "attributes": [
+    "NORMAL",
+    "_PANEL"
+  ],
+  "panels": {
+    "0": "salmon",
+    "1": "olivo",
+    "2": "blanco",
+    "3": "zocalo",
+    "4": "azotea",
+    "5": "vidrio",
+    "6": "madera",
+    "7": "herreria",
+    "8": "caratula"
+  }
+}

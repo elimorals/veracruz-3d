@@ -1,0 +1,36 @@
+{
+  "id": "xalapa-3d",
+  "name": "Xalapa 3D",
+  "state": "Veracruz",
+  "kind": "atlas",
+  "center": [
+    -96.9237,
+    19.5273
+  ],
+  "summary": "Xalapa y Coatepec en 3D sobre su relieve, con la catedral, el Palacio de Gobierno, el Museo de Antropología, manejo en auto, recorrido y datos abiertos.",
+  "stats": {
+    "edificios 3D": "194,318",
+    "monumentos": "3",
+    "capas de datos": "10"
+  },
+  "engine": "MapLibre + Three.js",
+  "live_url": "https://elimorals.github.io/veracruz-3d/?ciudad=xalapa",
+  "repo_url": "https://github.com/elimorals/veracruz-3d",
+  "author": {
+    "name": "elimorals",
+    "handle": "@elimorals",
+    "github": "https://github.com/elimorals"
+  },
+  "data_sources": [
+    "OpenStreetMap",
+    "Overture Maps",
+    "Google Open Buildings",
+    "Copernicus DEM",
+    "Copernicus Sentinel-2",
+    "JRC Global Surface Water",
+    "ESA WorldCover",
+    "Meta y WRI"
+  ],
+  "license": "Código MIT, modelos CC BY 4.0. Cada fuente conserva sus términos.",
+  "status": "beta"
+}

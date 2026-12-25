@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "id": "san-juan-de-ulua",
+  "name": "San Juan de Ulúa",
+  "city_id": "veracruz-3d",
+  "center": [
+    -96.1311,
+    19.2092
+  ],
+  "height_m": 27,
+  "height_source": "https://sites.research.google/gr/open-buildings/temporal/",
+  "author": "Veracruz 3D",
+  "license": "CC-BY-4.0",
+  "units": "m",
+  "up": "Y",
+  "base_y": 0,
+  "lod0": "lod0.glb",
+  "lod1": "lod1.glb",
+  "attributes": [
+    "NORMAL",
+    "_PANEL"
+  ],
+  "panels": {
+    "0": "coral",
+    "1": "sombra",
+    "2": "clara",
+    "3": "piso",
+    "4": "rojo",
+    "5": "vidrio",
+    "6": "madera",
+    "7": "herreria",
+    "8": "encalado"
+  }
+}

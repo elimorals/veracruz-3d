@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "id": "catedral-cordoba",
+  "name": "Catedral de la Inmaculada Concepción, Córdoba",
+  "city_id": "veracruz-3d",
+  "center": [
+    -96.934089,
+    18.893358
+  ],
+  "height_m": 43.5,
+  "height_source": "https://es.wikipedia.org/wiki/Catedral_de_C%C3%B3rdoba_(M%C3%A9xico)",
+  "author": "Veracruz 3D",
+  "license": "CC-BY-4.0",
+  "units": "m",
+  "up": "Y",
+  "base_y": 0,
+  "lod0": "lod0.glb",
+  "lod1": "lod1.glb",
+  "attributes": [
+    "NORMAL",
+    "_PANEL"
+  ],
+  "panels": {
+    "0": "azul",
+    "1": "crema",
+    "2": "zocalo",
+    "3": "azotea",
+    "4": "teja",
+    "5": "azulejo",
+    "6": "azulejo2",
+    "7": "blanco",
+    "8": "vidrio",
+    "9": "madera",
+    "10": "bronce",
+    "11": "herreria",
+    "12": "caratula"
+  }
+}

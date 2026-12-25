@@ -1,0 +1,57 @@
+{
+ "datos": [
+  {
+   "t": "Construcción",
+   "v": "1609 a 1627",
+   "fuente": "https://veracruz.mx/atractivo.php?idnota=1508",
+   "sitio": "Gobierno de Veracruz (turismo)"
+  },
+  {
+   "t": "Estilo",
+   "v": "Barroco sobrio",
+   "fuente": "https://repositorio.inah.gob.mx/o-264281",
+   "sitio": "Repositorio INAH"
+  },
+  {
+   "t": "Ocupaciones",
+   "v": "Tropas francesas en 1862 y estadounidenses en 1914",
+   "fuente": "https://veracruz.mx/atractivo.php?idnota=1508",
+   "sitio": "Gobierno de Veracruz (turismo)"
+  },
+  {
+   "t": "Rescate",
+   "v": "Abandonado de 1915 a 1934, cuando fue rescatado",
+   "fuente": "https://veracruz.mx/atractivo.php?idnota=1508",
+   "sitio": "Gobierno de Veracruz (turismo)"
+  }
+ ],
+ "mira": [
+  {
+   "v": "Los arcos de medio punto y el amplio balcón superior, que forma un portal abajo",
+   "fuente": "https://veracruz.mx/atractivo.php?idnota=1508",
+   "sitio": "Gobierno de Veracruz (turismo)"
+  },
+  {
+   "v": "La torre en la esquina",
+   "fuente": "https://repositorio.inah.gob.mx/o-264281",
+   "sitio": "Repositorio INAH"
+  },
+  {
+   "v": "El patio interior rodeado de amplias arquerías",
+   "fuente": "https://repositorio.inah.gob.mx/o-264281",
+   "sitio": "Repositorio INAH"
+  }
+ ],
+ "historia": [
+  {
+   "v": "En 1758 se le añadió una torre con reloj.",
+   "fuente": "https://veracruz.mx/atractivo.php?idnota=1508",
+   "sitio": "Gobierno de Veracruz (turismo)"
+  },
+  {
+   "v": "Otra fuente dice que la torre se terminó en 1786.",
+   "fuente": "https://programadestinosmexico.com/que-ver/arquitectura-colonial/palacio-municipal-veracruz.html",
+   "sitio": "Programa Destinos México"
+  }
+ ]
+}

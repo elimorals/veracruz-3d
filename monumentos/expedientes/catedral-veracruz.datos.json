@@ -1,0 +1,57 @@
+{
+ "datos": [
+  {
+   "t": "Terminación del templo",
+   "v": "1731",
+   "fuente": "https://es.wikipedia.org/wiki/Catedral_de_Veracruz",
+   "sitio": "Wikipedia"
+  },
+  {
+   "t": "Altura de la cúpula",
+   "v": "36 metros",
+   "fuente": "https://desdelafe.mx/noticias/turismo-religioso/catedral-de-veracruz-arquitectura-historia/",
+   "sitio": "Desde la Fe"
+  },
+  {
+   "t": "Interior",
+   "v": "Cinco naves",
+   "fuente": "https://desdelafe.mx/noticias/turismo-religioso/catedral-de-veracruz-arquitectura-historia/",
+   "sitio": "Desde la Fe"
+  },
+  {
+   "t": "Catedral desde",
+   "v": "1963",
+   "fuente": "https://es.wikipedia.org/wiki/Catedral_de_Veracruz",
+   "sitio": "Wikipedia"
+  }
+ ],
+ "mira": [
+  {
+   "v": "La cúpula octagonal con linternilla, recubierta con talavera de Puebla",
+   "fuente": "https://es.wikipedia.org/wiki/Catedral_de_Veracruz",
+   "sitio": "Wikipedia"
+  },
+  {
+   "v": "La torre única de tres cuerpos, al lado derecho del templo",
+   "fuente": "https://desdelafe.mx/noticias/turismo-religioso/catedral-de-veracruz-arquitectura-historia/",
+   "sitio": "Desde la Fe"
+  },
+  {
+   "v": "La fachada neoclásica, que da directo a la calle porque no tiene atrio",
+   "fuente": "https://desdelafe.mx/noticias/turismo-religioso/catedral-de-veracruz-arquitectura-historia/",
+   "sitio": "Desde la Fe"
+  }
+ ],
+ "historia": [
+  {
+   "v": "El gobernador Manuel Gutiérrez Zamora mandó construir la torre en 1859.",
+   "fuente": "https://desdelafe.mx/noticias/turismo-religioso/catedral-de-veracruz-arquitectura-historia/",
+   "sitio": "Desde la Fe"
+  },
+  {
+   "v": "Entre 2008 y 2013 tuvo su última reconstrucción.",
+   "fuente": "https://desdelafe.mx/noticias/turismo-religioso/catedral-de-veracruz-arquitectura-historia/",
+   "sitio": "Desde la Fe"
+  }
+ ]
+}
