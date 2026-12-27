@@ -1,25 +1,39 @@
 // Texto del cuadro "Acerca de".
 import { CIUDAD } from './ciudad.js';
-const costa = t => CIUDAD.costa ? t : '';
-export const ACERCA = `
-<p>Veracruz 3D es un atlas abierto de tres ciudades del estado: el Puerto de Veracruz con Boca del Río, Xalapa y Córdoba con Fortín. Sigue la idea de <a href="https://github.com/CoyStan/mexico-3d" target="_blank" rel="noopener">México 3D</a>, donde cada ciudad publica su propio mapa.</p>
-<h3>Qué es dato</h3>
-<ul><li>La huella de cada edificio, el relieve, la orilla del agua, las calles y los nombres.</li><li>La altura, con su origen: medida en OpenStreetMap, estimada por satélite o supuesta. Toca un edificio para verlo.</li><li>La posición del sol a cada hora y fecha.</li><li>La forma en planta de los monumentos. Si dice "aprox.", su altura es estimada.</li></ul>
-<h3>Qué es dibujo</h3>
-<ul><li>Colores, ventanas, puertas, toldos, tinacos y luces de noche. No describen al edificio real.</li><li>La especie de los árboles. Su lugar y altura vienen de un mapa satelital.</li>${costa('<li>Las olas. La dirección del viento es una de tres situaciones típicas.</li><li><b>Los barcos y las lanchas son simulados.</b> No son posiciones reales ni horarios de nadie. Pasan más seguido que en la vida real.</li>')}<li>El cielo y las nubes.</li><li>El auto${costa(' y la lancha')}. Las calles${costa(' y las orillas')} por donde pasan son dato, pero faltan los sentidos viales, los semáforos${costa(', la profundidad')} y el tránsito. No sirve para manejar${costa(' ni para navegar')} de verdad.</li><li>La altura, las pilas y los barandales de los puentes chicos. Por dónde cruzan sí es dato.</li><li>El detalle de los monumentos. Se modelaron a mano a partir de su planta y de fotos públicas: proporciones, adornos y colores son aproximados.</li></ul>
-<h3>Lo que no es</h3>
-<p>No sirve para calcular inundaciones ni para construir. El relieve abierto tiene errores de varios metros ${CIUDAD.costa ? 'y el puerto es muy bajo' : 'y aquí hay barrancas y laderas'}.</p>
-<h3>Fuentes y licencias</h3>
+import { t } from './i18n/index.js';
+import { esc } from './ficha.js';
+
+const a = (href, label) => `<a href="${href}" target="_blank" rel="noopener">${esc(label)}</a>`;
+const pLink = (key, replacements) => {
+  let s = esc(t(key));
+  for (const [k, html] of Object.entries(replacements)) {
+    s = s.replaceAll(`{${k}}`, html);
+  }
+  return s;
+};
+
+export function renderAcerca() {
+  const costa = html => CIUDAD.costa ? html : '';
+  return `
+<p>${pLink('about.intro', { mexico3d: a('https://github.com/CoyStan/mexico-3d', 'México 3D') })}</p>
+<h3>${esc(t('about.data_heading'))}</h3>
+<ul><li>${esc(t('about.data_1'))}</li><li>${esc(t('about.data_2'))}</li><li>${esc(t('about.data_3'))}</li><li>${esc(t('about.data_4'))}</li></ul>
+<h3>${esc(t('about.draw_heading'))}</h3>
+<ul><li>${esc(t('about.draw_1'))}</li><li>${esc(t('about.draw_2'))}</li>${costa(`<li>${esc(t('about.draw_waves'))}</li><li><b>${esc(t('about.draw_boats_bold'))}</b> ${esc(t('about.draw_boats_rest'))}</li>`)}<li>${esc(t('about.draw_sky'))}</li><li>${esc(t(CIUDAD.costa ? 'about.draw_vehicle_coast' : 'about.draw_vehicle_inland'))}</li><li>${esc(t('about.draw_bridges'))}</li><li>${esc(t('about.draw_monuments'))}</li></ul>
+<h3>${esc(t('about.not_heading'))}</h3>
+<p>${esc(t(CIUDAD.costa ? 'about.not_coast' : 'about.not_inland'))}</p>
+<h3>${esc(t('about.sources_heading'))}</h3>
 <ul>
-<li>Calles, nombres, uso y parte de los edificios: © colaboradores de <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>, ODbL.</li>
-<li>Edificios y lugares: <a href="https://overturemaps.org" target="_blank" rel="noopener">Overture Maps Foundation</a>, versión 2026-12-16, ODbL y CDLA Permissive 2.0.</li>
-<li>Altura y año de los edificios: <a href="https://sites.research.google/gr/open-buildings/temporal/" target="_blank" rel="noopener">Google Open Buildings 2.5D Temporal</a>, CC BY 4.0.</li>
-<li>Relieve: Copernicus DEM GLO-30, © DLR e.V. 2010-2014 y © Airbus Defence and Space GmbH 2014-2018, provisto por la Unión Europea y la ESA.</li>
-<li>Imagen de satélite y color del agua: contiene datos modificados de Copernicus Sentinel-2.</li>
-<li>Agua 1984 a 2021: JRC Global Surface Water, Comisión Europea.</li>
-<li>Cobertura del suelo: © ESA WorldCover 2021, CC BY 4.0.</li>
-<li>Población y altura de los árboles: Meta y World Resources Institute, CC BY 4.0.</li>
-<li>Fotos consultadas para modelar: Wikimedia Commons. No se incluyen en el sitio.</li><li>Cifras: INEGI, INAH y demás sitios citados en cada tarjeta.</li>
+<li>${pLink('about.src_osm', { link: a('https://www.openstreetmap.org/copyright', 'OpenStreetMap') })}</li>
+<li>${pLink('about.src_overture', { link: a('https://overturemaps.org', 'Overture Maps Foundation') })}</li>
+<li>${pLink('about.src_google', { link: a('https://sites.research.google/gr/open-buildings/temporal/', 'Google Open Buildings 2.5D Temporal') })}</li>
+<li>${esc(t('about.src_dem'))}</li>
+<li>${esc(t('about.src_sentinel'))}</li>
+<li>${esc(t('about.src_jrc'))}</li>
+<li>${esc(t('about.src_esa'))}</li>
+<li>${esc(t('about.src_meta'))}</li>
+<li>${esc(t('about.src_photos'))}</li><li>${esc(t('about.src_stats'))}</li>
 </ul>
-<h3>Programa</h3>
-<p>Código abierto con licencia MIT. Se basa en <a href="https://github.com/manuelrdz16/tampico-3d" target="_blank" rel="noopener">Tampico 3D</a>, de manuelrdz16, y usa MapLibre GL JS, Three.js y PMTiles. Los modelos de los monumentos usan CC BY 4.0. Tipografías Figtree y Bricolage Grotesque, SIL Open Font License. Todo se sirve desde este mismo sitio.</p>`;
+<h3>${esc(t('about.program_heading'))}</h3>
+<p>${pLink('about.program_body', { tampico3d: a('https://github.com/manuelrdz16/tampico-3d', 'Tampico 3D') })}</p>`;
+}

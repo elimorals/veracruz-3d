@@ -6,6 +6,7 @@ import { urlPublica } from './datos.js';
 import { aLocal } from './marco.js';
 import { CIELO } from './cielo.js';
 import { FICHAS } from './fichas.js';
+import { tMon } from './i18n/index.js';
 
 const PRESENTES = new Set(__MONUMENTOS__);
 const v = new THREE.Vector3(), v4 = new THREE.Vector4();
@@ -28,9 +29,23 @@ export class Monumentos {
     m.onBeforeCompile = s => { s.uniforms.uNoche = CIELO.uNoche; s.vertexShader = s.vertexShader.replace('#include <common>', '#include <common>\nvarying float vY;').replace('#include <begin_vertex>', '#include <begin_vertex>\nvY = ( modelMatrix * vec4( position, 1. ) ).y;'); s.fragmentShader = s.fragmentShader.replace('#include <common>', '#include <common>\nvarying float vY; uniform float uNoche;').replace('#include <color_fragment>', `#include <color_fragment>\ntotalEmissiveRadiance *= .25 + .9 * uNoche; totalEmissiveRadiance += uNoche * ( ${vid ? 'vec3( 1., .72, .38 ) * .7' : 'diffuseColor.rgb * vec3( 1., .72, .42 ) * ( .28 + .4 * smoothstep( 32., 4., vY ) )'} );`); }; return m;
   }
   rotular(e) {
-    const c = document.createElement('canvas'), g = c.getContext('2d'), k = 2, F = `${15 * k}px "Atlas Texto", sans-serif`; g.font = F; const w = Math.ceil(g.measureText(e.corto).width) + 26 * k, h = 30 * k; c.width = w; c.height = h; g.font = F; g.fillStyle = 'rgba(253,250,243,.96)'; g.strokeStyle = 'rgba(14,42,51,.22)'; g.lineWidth = k; g.beginPath(); g.roundRect(k, k, w - 2 * k, h - 2 * k, 9 * k); g.fill(); g.stroke(); g.fillStyle = '#e4572e'; g.beginPath(); g.arc(12 * k, h / 2, 3.6 * k, 0, 7); g.fill(); g.fillStyle = '#0e2a33'; g.textBaseline = 'middle'; g.fillText(e.corto, 20 * k, h / 2 + k);
+    const etiqueta = tMon(e.id, 'corto', e.corto);
+    const c = document.createElement('canvas'), g = c.getContext('2d'), k = 2, F = `${15 * k}px "Atlas Texto", sans-serif`; g.font = F; const w = Math.ceil(g.measureText(etiqueta).width) + 26 * k, h = 30 * k; c.width = w; c.height = h; g.font = F; g.fillStyle = 'rgba(253,250,243,.96)'; g.strokeStyle = 'rgba(14,42,51,.22)'; g.lineWidth = k; g.beginPath(); g.roundRect(k, k, w - 2 * k, h - 2 * k, 9 * k); g.fill(); g.stroke(); g.fillStyle = '#e4572e'; g.beginPath(); g.arc(12 * k, h / 2, 3.6 * k, 0, 7); g.fill(); g.fillStyle = '#0e2a33'; g.textBaseline = 'middle'; g.fillText(etiqueta, 20 * k, h / 2 + k);
     const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.generateMipmaps = false; t.minFilter = THREE.LinearFilter; const s = e.rotulo = new THREE.Sprite(new THREE.SpriteMaterial({ map: t, sizeAttenuation: false, depthTest: false, depthWrite: false, fog: false, transparent: true })); s.renderOrder = 100 - e.prio; s.center.set(.5, 0); s.matrixAutoUpdate = false; e.w = w / k; e.h = h / k;
     const lin = e.tallo = new THREE.Line(new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(), new THREE.Vector3(0, 1, 0)]), new THREE.LineBasicMaterial({ color: '#fdfaf3', fog: false })); lin.matrixAutoUpdate = false; lin.renderOrder = 60; this.rotulos.add(s, lin); this.colocar(e);
+  }
+  refrescarRotulos() {
+    for (const e of this.l) {
+      if (!e.rotulo) continue;
+      this.rotulos.remove(e.rotulo, e.tallo);
+      e.rotulo.material.map?.dispose();
+      e.rotulo.material.dispose();
+      e.tallo.geometry.dispose();
+      e.tallo.material.dispose();
+      e.rotulo = e.tallo = null;
+      this.rotular(e);
+    }
+    this.alCambiar();
   }
   colocar(e) { e.punta = e.y + (e.alto ?? e.altura_m ?? 15); }
   /** Elige el nivel de detalle y acomoda los rótulos sin que se encimen */
