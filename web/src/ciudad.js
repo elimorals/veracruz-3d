@@ -8,4 +8,4 @@ export const DATUM = CIUDAD.datum ?? 0;
 export const COSTA = CIUDAD.costa ? CIUDAD.linea_costa ?? null : null;
 /** Mar fuera de los datos: `cruce_z` es donde la costa sale del mapa por el este; `sur`, la costa que sigue de ahí */
 export const MAR_FUERA = CIUDAD.mar_fuera ?? null;
-export const enlaceA = id => `?ciudad=${id}`;
+export const enlaceA = (id, lang) => lang && lang !== 'es' ? `?ciudad=${id}&lang=${lang}` : `?ciudad=${id}`;

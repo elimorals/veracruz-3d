@@ -1,15 +1,17 @@
 // Mandos: palanca y pedales al tacto, teclado y arrastre para mirar alrededor.
 import { icono } from '../iconos.js';
 import { CIUDAD } from '../ciudad.js';
+import { t } from '../i18n/index.js';
+import { esc } from '../ficha.js';
 const SIN_MAR = CIUDAD.costa ? '' : ' hidden';
 const TECLA = { ArrowUp: 'g', w: 'g', W: 'g', ArrowDown: 'f', s: 'f', S: 'f', ArrowLeft: 'i', a: 'i', A: 'i', ArrowRight: 'd', d: 'd', D: 'd', ' ': 'm' };
 export class Mando {
   constructor({ accion, lienzo }) {
     this.t = {}; this.palanca = { x: 0, y: 0, on: false }; this.pedal = { g: 0, f: 0 }; this.mira = { x: 0, y: 0, on: false, t: 0 }; this.valor = { giro: 0, gas: 0, freno: 0, mano: false };
-    const r = this.raiz = document.createElement('section'); r.className = 'manejo'; r.setAttribute('aria-label', 'Mandos del vehículo');
-    r.innerHTML = `<div class="m-alto"><button type="button" class="m-salir" data-mj="salir">${icono('cerrar')}<span>Salir</span></button><div class="m-lugar" aria-live="polite"><b></b><small></small></div><div class="m-lado"><button type="button" data-mj="camara" aria-label="Cambiar de cámara">${icono('camara')}</button><button type="button" data-mj="hora" aria-label="Cambiar la hora">${icono('luz')}</button><button type="button" data-mj="viento"${SIN_MAR} aria-label="Cambiar el viento">${icono('viento')}</button><button type="button" data-mj="otro"${SIN_MAR} aria-label="Cambiar de vehículo">${icono('lancha')}</button><button type="button" data-mj="volver" aria-label="Regresar a la calle${CIUDAD.costa ? ' o al agua libre' : ''}">${icono('giro')}</button></div></div>
+    const r = this.raiz = document.createElement('section'); r.className = 'manejo'; r.setAttribute('aria-label', t('drive.hud_label'));
+    r.innerHTML = `<div class="m-alto"><button type="button" class="m-salir" data-mj="salir">${icono('cerrar')}<span>${esc(t('drive.exit'))}</span></button><div class="m-lugar" aria-live="polite"><b></b><small></small></div><div class="m-lado"><button type="button" data-mj="camara" aria-label="${esc(t('drive.change_camera'))}">${icono('camara')}</button><button type="button" data-mj="hora" aria-label="${esc(t('drive.change_time'))}">${icono('luz')}</button><button type="button" data-mj="viento"${SIN_MAR} aria-label="${esc(t('drive.change_wind'))}">${icono('viento')}</button><button type="button" data-mj="otro"${SIN_MAR} aria-label="${esc(t('drive.change_vehicle'))}">${icono('lancha')}</button><button type="button" data-mj="volver" aria-label="${esc(t(CIUDAD.costa ? 'drive.return_street_or_water' : 'drive.return_street'))}">${icono('giro')}</button></div></div>
 <div class="m-vel"><b>0</b><span>km/h</span></div><p class="m-ayuda"></p>
-<div class="m-palanca" role="slider" aria-label="Volante" aria-valuemin="-100" aria-valuemax="100" aria-valuenow="0" tabindex="-1"><i></i></div><div class="m-pedales"><button type="button" class="m-freno" data-p="f">Freno</button><button type="button" class="m-gas" data-p="g">Acelera</button></div>`;
+<div class="m-palanca" role="slider" aria-label="${esc(t('drive.steering'))}" aria-valuemin="-100" aria-valuemax="100" aria-valuenow="0" tabindex="-1"><i></i></div><div class="m-pedales"><button type="button" class="m-freno" data-p="f">${esc(t('drive.brake'))}</button><button type="button" class="m-gas" data-p="g">${esc(t('drive.accelerate'))}</button></div>`;
     document.body.append(r); this.$ = s => r.querySelector(s); r.addEventListener('click', e => { const b = e.target.closest('[data-mj]'); if (b) accion(b.dataset.mj); });
     for (const t of ['touchstart', 'touchmove', 'dblclick', 'contextmenu']) r.addEventListener(t, e => { if (!e.target.closest('[data-mj]') && e.cancelable) e.preventDefault(); }, { passive: false }); // sin lupa ni zoom de iOS
     const p = this.$('.m-palanca'), bola = p.firstChild; let c = null, id = null;
@@ -28,7 +30,7 @@ export class Mando {
     const m = this.mira; if (!m.on && performance.now() - m.t > 900) { const q = Math.exp(-dt * 2.6); m.x *= q; m.y *= q; } return v;
   }
   tablero({ kmh, lugar, detalle }) { const a = Math.round(kmh); if (a !== this.a) { this.a = a; this.$('.m-vel b').textContent = a; } if (lugar !== this.l || detalle !== this.dt) { this.l = lugar; this.dt = detalle; this.$('.m-lugar b').textContent = lugar; this.$('.m-lugar small').textContent = detalle; } }
-  tipo(t) { this.raiz.dataset.tipo = t; const b = this.$('[data-mj="otro"]'); b.innerHTML = icono(t === 'auto' ? 'lancha' : 'auto'); b.setAttribute('aria-label', t === 'auto' ? 'Cambiar a lancha' : 'Cambiar a auto'); const tac = matchMedia('(pointer: coarse)').matches; this.ayudar(tac ? 'La palanca dirige y también acelera. Arrastra la vista para mirar alrededor.' : 'Flechas o WASD. Espacio: freno de mano. C: cámara. R: regresar. Esc: salir.'); }
+  tipo(tipo) { this.raiz.dataset.tipo = tipo; const b = this.$('[data-mj="otro"]'); b.innerHTML = icono(tipo === 'auto' ? 'lancha' : 'auto'); b.setAttribute('aria-label', t(tipo === 'auto' ? 'drive.switch_to_boat' : 'drive.switch_to_auto')); const tac = matchMedia('(pointer: coarse)').matches; this.ayudar(t(tac ? 'drive.help_touch' : 'drive.help_keys')); }
   ayudar(t) { const a = this.$('.m-ayuda'); a.textContent = t; a.hidden = false; clearTimeout(this.ta); this.ta = setTimeout(() => { a.hidden = true; }, 6000); }
   quitar() { clearTimeout(this.ta); for (const [o, t, f, k] of this.oye) o.removeEventListener(t, f, k); this.raiz.remove(); }
 }
