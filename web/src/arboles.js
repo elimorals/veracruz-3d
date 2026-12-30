@@ -28,6 +28,8 @@ function material(tipo, reloj) {
     .replace('#include <beginnormal_vertex>', 'float ca = cos( giro.x ), sa = sin( giro.x ); mat2 gr = mat2( ca, sa, - sa, ca ); vec3 objectNormal = normal; objectNormal.xz = gr * objectNormal.xz;')
     .replace('#include <begin_vertex>', `vec3 transformed = position; transformed.xz = gr * transformed.xz; transformed *= inst.w; ${tipo === 'tinaco' || tipo === 'equipo' ? '' : 'transformed.x += sin( uT * 1.3 + inst.x * .05 + inst.z * .07 ) * .012 * transformed.y * position.y;'} transformed += inst.xyz; `)
     .replace('#include <color_vertex>', `#include <color_vertex>\n${tipo === 'tinaco' ? 'vColor.rgb *= giro.y < .72 ? vec3( .035, .035, .04 ) : giro.y < .88 ? vec3( .62, .56, .42 )   : vec3( .1, .24, .4 );' : tipo === 'equipo' ? '' : 'vColor.rgb *= vec3( .82 + .42 * giro.y, .86 + .24 * giro.y, .82 + .2 * giro.y );'}`); };
+  // El texto de onBeforeCompile es el mismo para todos los tipos: sin clave propia, Three.js les da a todos el primer programa que compiló.
+  m.customProgramCacheKey = () => tipo;
   return m;
 }
 const prof = () => { const m = new THREE.MeshDepthMaterial({ side: THREE.DoubleSide }); m.onBeforeCompile = s => { s.vertexShader = s.vertexShader.replace('#include <common>', '#include <common>\nattribute vec4 inst; attribute vec2 giro;').replace('#include <begin_vertex>', 'float ca = cos( giro.x ), sa = sin( giro.x ); vec3 transformed = position; transformed.xz = mat2( ca, sa, - sa, ca ) * transformed.xz; transformed = transformed * inst.w + inst.xyz;'); }; return m; };
