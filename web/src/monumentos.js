@@ -25,6 +25,7 @@ export class Monumentos {
   }
   material(m) { // luz de noche: baña la base y enciende los vidrios
     m = new THREE.MeshLambertMaterial({ color: m.color, emissive: m.emissive, side: m.side, name: m.name }); const vid = /vidrio|ventan|cristal|vano|luz|lampar/i.test(m.name) ? 1 : 0;
+    m.customProgramCacheKey = () => 'monumento' + vid; // sin clave propia, vidrios y muros compartirían el mismo brillo
     m.onBeforeCompile = s => { s.uniforms.uNoche = CIELO.uNoche; s.vertexShader = s.vertexShader.replace('#include <common>', '#include <common>\nvarying float vY;').replace('#include <begin_vertex>', '#include <begin_vertex>\nvY = ( modelMatrix * vec4( position, 1. ) ).y;'); s.fragmentShader = s.fragmentShader.replace('#include <common>', '#include <common>\nvarying float vY; uniform float uNoche;').replace('#include <color_fragment>', `#include <color_fragment>\ntotalEmissiveRadiance *= .25 + .9 * uNoche; totalEmissiveRadiance += uNoche * ( ${vid ? 'vec3( 1., .72, .38 ) * .7' : 'diffuseColor.rgb * vec3( 1., .72, .42 ) * ( .28 + .4 * smoothstep( 32., 4., vY ) )'} );`); }; return m;
   }
   rotular(e) {
