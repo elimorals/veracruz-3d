@@ -9,6 +9,8 @@ import { CIUDAD } from './ciudad.js';
 import { TEXTO } from './contenido.js';
 import { LIMITES, aLonLat, aLocal } from './marco.js';
 import { NIVELES, elegir, guardar } from './calidad.js';
+import { conAtras } from './atras.js';
+import { vigilar } from './resguardo.js';
 import { diaDelAnio } from './sol.js';
 import { Relieve } from './relieve.js';
 import { Escena } from './escena.js';
@@ -39,7 +41,7 @@ async function arrancar() {
   await fuentes; const M = .06;
   const mapa = window.mapa = new Mapa({ container: 'mapa', style: crearEstilo(estado), center: [vlon, vlat], zoom: vz, pitch: vp, bearing: vb, minZoom: 9.6, maxZoom: 21.4, maxPitch: 80, maxBounds: [[LIMITES[0] - M, LIMITES[1] - M], [LIMITES[2] + M * 1.6, LIMITES[3] + M]], canvasContextAttributes: { antialias: true, powerPreference: 'high-performance' }, attributionControl: false, pixelRatio: Math.min(devicePixelRatio || 1, niveles().dpr), fadeDuration: 200, cancelPendingTileRequestsWhileZooming: false, renderWorldCopies: false, dragRotate: true, localIdeographFontFamily: false });
   mapa.on('error', e => console.warn('mapa', e.error?.message ?? e)); mapa.touchZoomRotate.enableRotation(); mapa.keyboard.enable();
-  mapa.addImage('alfiler', alfiler());
+  mapa.addImage('alfiler', alfiler()); vigilar(mapa, () => window.atlas?.api.enlace());
   const relieve = new Relieve(), edificios = new Edificios(niveles), monumentos = new Monumentos({ relieve }), arboles = new Arboles({ calidad: niveles, relieve, edificios }), mar = new Mar({ calidad: () => estado.calidad, niveles }), puentes = new Puentes({ relieve });
   const escena = new Escena({ mapa, relieve, calidad: niveles }), repintar = () => mapa.triggerRepaint();
   escena.escena.add(mar.grupo, edificios.grupo, arboles.grupo, monumentos.grupo, puentes.grupo, mar.faroles); escena.reflejables = [edificios.grupo, monumentos.grupo, puentes.grupo, arboles.grupo]; escena.agua = mar; escena.antesReflejo = si => { vida?.enReflejo(si && estado.calidad !== 'alta'); edificios.soloCerca(si, estado.calidad === 'alta' ? 1400 : 500); for (const l of Object.values(arboles.lotes)) for (const [i, x] of l.entries()) x.m.visible = si ? i === 0 && l.length > 1 && x.n > 0 : x.n > 0; };
@@ -78,6 +80,7 @@ async function arrancar() {
   const volar = ([lon, lat, zoom, pitch, bearing], ms, padding = SIN) => { giro.detener(); const o = { center: [lon, lat], zoom, pitch, bearing, padding }; quieto.matches ? mapa.jumpTo(o) : mapa.flyTo({ ...o, duration: ms, maxDuration: 9000, curve: 1.3, essential: true }); };
   // Sobre la imagen de satélite o sobre una capa de datos, las calles se aclaran para dejar ver lo de abajo
   function calles() { const datos = porId(estado.capa).modo === 'maqueta', f = estado.satelite ? .38 : datos ? .5 : 1, g = estado.satelite ? 0 : datos ? .18 : 1; if (f === calles.f && g === calles.g) return; calles.f = f; calles.g = g; for (const [k, min] of [['local', 12.6], ['secundaria', 11], ['primaria', 9], ['mayor', 8]]) for (const [p, v] of [['calle-', f], ['borde-', g]]) if (mapa.getLayer(p + k)) mapa.setPaintProperty(p + k, 'line-opacity', ['interpolate', ['linear'], ['zoom'], min, 0, min + .6, v]); }
+  const alManejar = conAtras(() => manejo.salir());
   const api = {
     estado, mapa, monumentos, volar, soltar, giro, quieto, inicio: () => volar(INICIO),
     async capa(id) { estado.capa = id; const c = await encender(id, ambito); calles(); sucio = true; repintar(); return c; },
@@ -86,7 +89,7 @@ async function arrancar() {
     satelite(si) { estado.satelite = si; if (mapa.getLayer('satelite')) mapa.setLayoutProperty('satelite', 'visibility', si ? 'visible' : 'none'); calles(); repintar(); },
     calidad(c) { estado.calidad = c; guardar(c); mapa.setPixelRatio(Math.min(devicePixelRatio || 1, niveles().dpr)); mar.fijarCalidad(c); mar.fijar(estadoAgua()); arboles.armar(); escena.sombraSucia = true; sucio = true; repintar(); },
     /** tipo: auto | lancha. desde: [lon, lat, rumbo] o null para empezar donde está la vista. Contesta un texto si no se pudo. */
-    async manejar(tipo, desde = null) { giro.detener(); mapa.stop(); soltar(); if (!manejo) { const { Manejo } = await import('./conducir/index.js'); manejo ??= new Manejo({ mapa, escena, relieve, mar, monumentos, puentes, vida: () => vida, api, alSalir: () => { sucio = true; ui.alSalirDeManejar(); repintar(); } }); window.atlas.manejo = manejo; } return manejo.entrar(tipo, desde); },
+    async manejar(tipo, desde = null) { giro.detener(); mapa.stop(); soltar(); if (!manejo) { const { Manejo } = await import('./conducir/index.js'); manejo ??= new Manejo({ mapa, escena, relieve, mar, monumentos, puentes, vida: () => vida, api, alSalir: () => { alManejar(false); sucio = true; ui.alSalirDeManejar(); repintar(); } }); window.atlas.manejo = manejo; } const x = await manejo.entrar(tipo, desde); alManejar(manejo.activo); return x; },
     pinchar(l) { mapa.getSource('lugares').setData({ type: 'FeatureCollection', features: [{ type: 'Feature', properties: { n: l.n }, geometry: { type: 'Point', coordinates: [l.lon, l.lat] } }] }); },
     elegir(id) { monumentos.elegido = id; repintar(); },
     enlace() { const u = new URL(location.href.split(/[?#]/)[0]), c = mapa.getCenter(), p = u.searchParams; p.set('ciudad', CIUDAD.id); p.set('vista', [c.lng.toFixed(5), c.lat.toFixed(5), mapa.getZoom().toFixed(2), mapa.getPitch().toFixed(0), mapa.getBearing().toFixed(0)].join(',')); p.set('hora', estado.hora.toFixed(1)); if (estado.capa !== 'ciudad') p.set('capa', estado.capa); if (CIUDAD.costa && estado.viento !== 'brisa') p.set('viento', estado.viento); if (estado.satelite) p.set('satelite', '1'); return u.href.replaceAll('%2C', ','); },

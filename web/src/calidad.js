@@ -1,3 +1,4 @@
+import { trasPausa } from './resguardo.js';
 // Presupuestos por nivel. 'media' está pensada para un iPhone.
 export const NIVELES = {
   alta: { nombre: 'Alta', dpr: 2, sombra: 3072, radioDetalle: 4200, triangulos: 1500000, arboles: 22000, arbolesCerca: 1500, radioArboles: 2100, tinacos: true, fps: 40, radioMedio: 14000 },
@@ -13,6 +14,6 @@ export function automatica() {
 export function elegir(pedida) {
   if (NIVELES[pedida]) return pedida;
   try { const g = localStorage.getItem('veracruz3d.calidad'); if (NIVELES[g]) return g; } catch { /* sin almacenamiento */ }
-  return automatica();
+  return trasPausa(automatica());
 }
 export const guardar = c => { try { localStorage.setItem('veracruz3d.calidad', c); } catch { /* */ } };

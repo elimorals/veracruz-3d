@@ -6,6 +6,7 @@ import { preparar, buscar } from './buscar.js';
 import { ACERCA } from './acerca.js';
 import { cifras } from './cifras.js';
 import { NIVELES } from './calidad.js';
+import { conAtras } from './atras.js';
 import { TEXTO } from './contenido.js';
 import { CIUDAD, CIUDADES, enlaceA } from './ciudad.js';
 import { salidaPuesta } from './sol.js';
@@ -86,6 +87,8 @@ export function crearInterfaz(api) {
     else if (d.t) { if (d.t === 'fin' || (d.t === '1' && parada === TEXTO.paradas.length - 1)) finTour(); else irParada(parada + +d.t); }
     else if (d.c === 'mas') api.mapa.zoomIn(); else if (d.c === 'menos') api.mapa.zoomOut(); else if (d.c === 'norte') api.mapa.easeTo({ bearing: 0 }); else if (d.c === 'compartir') compartir(); else if (d.c === 'satelite') { const si = !e.satelite; api.satelite(si); b.setAttribute('aria-pressed', String(si)); }
   });
+  // En un celular, Atrás hace lo que Escape. Estas cajas se muestran y se esconden con `hidden`, así que basta con mirarlo.
+  for (const [caja, cerrar] of [[panel, () => cerrarPanel(true)], [ficha, cerrarFicha], [tour, finTour]]) { const avisar = conAtras(cerrar); new MutationObserver(() => avisar(!caja.hidden)).observe(caja, { attributeFilter: ['hidden'] }); }
   document.addEventListener('keydown', ev => { if (ev.key !== 'Escape' || document.body.classList.contains('manejando')) return; if (abierto) cerrarPanel(true); else if (parada >= 0) finTour(); else cerrarFicha(); });
   return { capa, abrir, manejar, SALIDAS, alSalirDeManejar() { ctrl.querySelector('.hora').textContent = hhmm(e.hora); }, mostrarMonumento, irMonumento, mostrarEdificio: x => mostrarFicha(deEdificio(x)), cerrarFicha, irParada, decir, cargado() { const c = $('.carga'); if (!c || c.classList.contains('fuera')) return; c.classList.add('fuera'); setTimeout(() => c.remove(), 600); } };
 }
