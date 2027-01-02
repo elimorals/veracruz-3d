@@ -1,4 +1,4 @@
-// Atrás cierra lo que está abierto, en vez de salir de la ciudad. Viene de starter/visit.js, de México 3D: https://github.com/CoyStan/mexico-3d
+// Atrás cierra lo que está abierto, en vez de salir de la ciudad. Es la versión de esta ciudad de un archivo que propuse para México 3D: https://github.com/CoyStan/mexico-3d/pull/50
 const abiertas = []; // la función que cierra cada cosa abierta, de la primera a la última
 let pasos = history.state?.pasos ?? 0, turno = 0, regreso = null; // regreso: la dirección de antes, mientras el navegador quita pasos
 /** Deja en el historial un paso por cada cosa abierta. Espera un instante: si al cerrar una se abre otra, usan el mismo. */

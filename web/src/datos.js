@@ -17,11 +17,13 @@ export const hay = nombre => PRESENTES.has(nombre);
 
 /** Fuente de PMTiles: pide trozos con Range y, si el servidor contesta con el archivo entero (200), lo guarda y corta de ahí. */
 export class FuenteSitio {
-  constructor(url) { this.url = url; this.entero = null; this.primera = null; }
+  constructor(url) { this.url = url; this.entero = null; this.primera = null; this.rangos = false; }
   getKey() { return this.url; }
   async pedir(a, n, signal) {
-    const r = await fetch(this.url, { headers: { Range: `bytes=${a}-${a + n - 1}` }, signal });
-    if (r.status === 206) return { data: await r.arrayBuffer() };
+    // Chrome atiende en fila los trozos de una misma dirección. Con ?r= cada uno tiene la suya y se bajan a la vez.
+    // Solo si el servidor dice que entiende Range: uno que no, mandaría el archivo entero por cada trozo.
+    const r = await fetch(this.url + (this.rangos ? `?r=${a}-${n}` : ''), { headers: { Range: `bytes=${a}-${a + n - 1}` }, signal });
+    if (r.status === 206) { this.rangos ||= r.headers.get('Accept-Ranges') === 'bytes'; return { data: await r.arrayBuffer() }; }
     if (!r.ok) throw new Error(`${this.url}: HTTP ${r.status}`);
     const b = await r.arrayBuffer();
     if (b.byteLength > n || a === 0) { this.entero = b; return this.cortar(a, n); }

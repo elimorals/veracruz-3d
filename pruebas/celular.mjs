@@ -1,7 +1,8 @@
-// Lo que se nota con un celular: Atrás cierra lo que está abierto y la ciudad vuelve sin recargar sin parar: node pruebas/celular.mjs
+// Lo que se nota con un celular: Atrás cierra lo que está abierto, la ciudad vuelve sin recargar sin parar y cada trozo de un .pmtiles tiene su dirección: node pruebas/celular.mjs
+import http from 'node:http';
 let mal = 0; const ok = (n, c, d = '') => { console.log(c ? 'bien ' : 'MAL  ', n, d); if (!c) mal++; };
 // Un reloj de mentiras, para que no importe qué tan ocupada está la computadora
-let ahora = 0; const cola = [], pasa = ms => { const fin = ahora + ms; for (let s; (s = cola.sort((a, b) => a.t - b.t)[0])?.t <= fin; ahora = s.t, s.f()) cola.shift(); ahora = fin; }; globalThis.setTimeout = (f, ms = 0) => cola.push({ t: ahora + ms, f });
+let ahora = 0; const reloj = setTimeout, cola = [], pasa = ms => { const fin = ahora + ms; for (let s; (s = cola.sort((a, b) => a.t - b.t)[0])?.t <= fin; ahora = s.t, s.f()) cola.shift(); ahora = fin; }; globalThis.setTimeout = (f, ms = 0) => cola.push({ t: ahora + ms, f });
 // Y un historial. Como en Chrome, ir para atrás tarda un momento y llega a donde iba aunque entretanto se agregue un paso.
 const H = [{ state: null, url: 'https://ciudad/' }], oyen = []; let en = 0; const llega = i => { en = i; for (const f of oyen) f({ state: H[en].state }); };
 Object.assign(globalThis, {
@@ -20,4 +21,10 @@ const caja = () => { const c = { si: false, poner(si) { c.si = si; avisar(si); }
 const { puede, trasPausa } = await import('../web/src/resguardo.js'), m = new Map(), c = { getItem: k => m.get(k) ?? null, setItem: (k, v) => m.set(k, v) };
 ok('se abre sola una vez y no más', puede(1e12, c) && !puede(1e12 + 60e3, c) && puede(1e12 + 6 * 60e3, c)); ok('sin almacenamiento no se arriesga', !puede(1e12, { getItem() { throw new Error('no'); } }));
 globalThis.sessionStorage = c; ok('sin pausa, la calidad de siempre', trasPausa('media') === 'media'); m.set('veracruz3d.ligero', '1'); ok('después de una pausa, un nivel abajo', trasPausa('alta') === 'media' && trasPausa('media') === 'ligera' && trasPausa('ligera') === 'ligera');
+globalThis.setTimeout = reloj; globalThis.document = { baseURI: 'http://ciudad/' }; globalThis.__DATOS__ = {}; const { FuenteSitio } = await import('../web/src/datos.js'), todo = Uint8Array.from({ length: 1000 }, (_, i) => i % 251);
+for (const rangos of [true, false]) {
+  const pedidos = [], s = http.createServer((q, r) => { pedidos.push(q.url); const t = rangos && /bytes=(\d+)-(\d+)/.exec(q.headers.range); if (t) r.writeHead(206, { 'Accept-Ranges': 'bytes' }); r.end(t ? todo.subarray(+t[1], +t[2] + 1) : todo); }); await new Promise(f => s.listen(0, '127.0.0.1', f));
+  const f = new FuenteSitio(`http://127.0.0.1:${s.address().port}/a.pmtiles`), l = await Promise.all([[0, 100], [100, 50], [300, 20], [500, 5]].map(([a, n]) => f.getBytes(a, n).then(({ data }) => data.byteLength === n && new Uint8Array(data)[0] === a % 251))); s.close(); s.closeAllConnections();
+  ok(rangos ? 'cada trozo tiene su dirección' : 'sin Range, el archivo entero se baja una vez', l.every(Boolean) && (rangos ? new Set(pedidos).size === 4 : pedidos.length === 1), pedidos.join(' '));
+}
 console.log(mal ? `${mal} pruebas mal` : 'todas bien'); process.exit(mal ? 1 : 0);
